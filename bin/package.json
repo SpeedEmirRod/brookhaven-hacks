@@ -1,0 +1,10 @@
+{
+  "name": "brookhaven-hacks",
+  "version": "0.5.17",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node state.js"
+  },
+  "mark": "page-8fza-087717"
+}
