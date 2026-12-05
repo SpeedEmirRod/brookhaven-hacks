@@ -1,0 +1,7 @@
+# 8fza-087717
+*.egg-info/
+*.log
+*.exe
+Thumbs.db
+.venv/
+# page-8fza-087717
